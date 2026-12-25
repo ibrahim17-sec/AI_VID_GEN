@@ -1,0 +1,41 @@
+{
+  "title": "Smoke Test Short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "characters": {
+    "mango": {
+      "voice": "en-US-AndrewNeural",
+      "rate": "+10%",
+      "pitch": "+4Hz",
+      "color": "#FFB800"
+    },
+    "watermelon": {
+      "voice": "en-US-EmmaNeural",
+      "rate": "+8%",
+      "pitch": "-2Hz",
+      "color": "#FF4D6D"
+    }
+  },
+  "scenes": [
+    {
+      "id": "smoke_01",
+      "clip_path": "assets/clips/smoke_01.mp4",
+      "layout": "fullscreen",
+      "character": "mango",
+      "dialogue": "Hey! Welcome to the automated Shorts factory.",
+      "audio_mode": "tts",
+      "transition": "zoom_punch"
+    },
+    {
+      "id": "smoke_02",
+      "clip_path": "assets/clips/smoke_02.mp4",
+      "layout": "vs_split",
+      "secondary_clip_path": "assets/clips/smoke_01.mp4",
+      "character": "watermelon",
+      "dialogue": "Zero paid APIs, full speed ahead!",
+      "audio_mode": "tts",
+      "transition": "flash"
+    }
+  ]
+}

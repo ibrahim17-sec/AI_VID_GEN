@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node / Remotion
+remotion/node_modules/
+remotion/.remotion/
+remotion/public/media/
+remotion/public/audio/
+remotion/public/sfx/
+
+# Portable binaries & cloned reference repos
+tools/
+references/
+
+# Generated build artifacts & renders
+build/
+output/
+assets/clips/*.mp4
+assets/clips/*.mov
+assets/clips/*.png
+assets/clips/*.jpg
+assets/sfx/*.wav
+assets/sfx/*.mp3
+assets/music/*.mp3
+assets/music/*.wav
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log

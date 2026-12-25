@@ -1,0 +1,63 @@
+{
+  "title": "Mango vs Watermelon Showdown",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "music": {
+    "path": "assets/music/bg_loop.mp3",
+    "volume": 0.12
+  },
+  "characters": {
+    "mango": {
+      "voice": "en-US-AndrewNeural",
+      "rate": "+8%",
+      "pitch": "+4Hz",
+      "color": "#FFB800"
+    },
+    "watermelon": {
+      "voice": "en-US-EmmaNeural",
+      "rate": "+4%",
+      "pitch": "-2Hz",
+      "color": "#FF4D6D"
+    },
+    "narrator": {
+      "voice": "en-US-GuyNeural",
+      "rate": "+5%",
+      "pitch": "+0Hz",
+      "color": "#39E508"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "clip_path": "assets/clips/scene_01.mp4",
+      "layout": "fullscreen",
+      "character": "mango",
+      "dialogue": "Wait, you really think you're the king of summer?",
+      "audio_mode": "tts",
+      "sfx": "assets/sfx/whoosh.wav",
+      "transition": "zoom_punch"
+    },
+    {
+      "id": "scene_02",
+      "clip_path": "assets/clips/scene_02.mp4",
+      "layout": "vs_split",
+      "secondary_clip_path": "assets/clips/scene_01.mp4",
+      "character": "watermelon",
+      "dialogue": "Obviously! Ninety-two percent pure hydration, bro.",
+      "audio_mode": "tts",
+      "sfx": "assets/sfx/pop.wav",
+      "transition": "flash"
+    },
+    {
+      "id": "scene_03",
+      "clip_path": "assets/clips/scene_03.png",
+      "layout": "fullscreen",
+      "character": "narrator",
+      "dialogue": "Drop a comment — Mango or Watermelon?",
+      "audio_mode": "tts",
+      "sfx": "assets/sfx/ding.wav",
+      "transition": "cut"
+    }
+  ]
+}
